@@ -29,7 +29,8 @@ The script will:
 
 ### Open in Colab
 
-1. Upload `mnist_digit_recognition_tensorflow_colab.ipynb` to [Google Colab](https://colab.research.google.com/), or
-2. In Colab: **File → Upload notebook** and select the file
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/duncanmwirigi/Handwritten-Digit-Recognition-MNIST/blob/main/mnist_digit_recognition_tensorflow_colab.ipynb)
 
-TensorFlow is already installed in Colab — just run all cells.
+**Direct link:** [Open TensorFlow notebook in Google Colab](https://colab.research.google.com/github/duncanmwirigi/Handwritten-Digit-Recognition-MNIST/blob/main/mnist_digit_recognition_tensorflow_colab.ipynb)
+
+TensorFlow is already installed in Colab — click the badge, then **Runtime → Run all**.
